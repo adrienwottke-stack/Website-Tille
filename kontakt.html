@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt & Anfahrt | Tille Motorgeräte Guttau Bautzen</title>
+  <meta name="description" content="Kontaktieren Sie Tille Motorgeräte in Guttau. Ihr Weg zu uns: Anfahrtsbeschreibung, Kontaktformular, Telefonnummern und Öffnungszeiten.">
+  <link rel="stylesheet" href="/style.css">
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="/" class="logo-link">
+        <img class="logo-img" src="https://www.motorgeraete-tille.de/fotos/sites/308/2018/10/cropped-kopievonlogotille67.jpg" alt="Tille Motorgeräte Logo">
+      </a>
+      
+      <button class="mobile-menu-toggle" aria-label="Menü öffnen">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <nav class="nav-menu">
+        <a href="/" class="nav-link">Startseite</a>
+        <a href="/produkte.html" class="nav-link">Produkte</a>
+        <a href="/service.html" class="nav-link">Service & Werkstatt</a>
+        <a href="/mietgeraete.html" class="nav-link">Mietgeräte</a>
+        <a href="/ueber-uns.html" class="nav-link">Über uns</a>
+        <a href="/kontakt.html" class="nav-link">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Intro Header -->
+  <section class="page-intro-header">
+    <div class="container">
+      <h1>Kontakt & Anfahrt</h1>
+      <div class="page-intro-breadcrumbs">
+        <a href="/">Startseite</a> <span>/</span> Kontakt
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Contact Details Grid -->
+  <section class="section">
+    <div class="container grid-2">
+      
+      <!-- Contact Info Panels -->
+      <div>
+        <span class="section-subtitle">Schnell erreichbar</span>
+        <h2 style="margin-bottom: var(--space-lg);">Geschäftsstelle Guttau</h2>
+        <p class="lead" style="margin-bottom: var(--space-xl);">Haben Sie Fragen vorab oder möchten Sie uns direkt sprechen? Wir sind während der Öffnungszeiten telefonisch und per Mail für Sie da.</p>
+        
+        <div class="card" style="margin-bottom: var(--space-lg);">
+          <div style="display: flex; flex-direction: column; gap: var(--space-md);">
+            <div style="display: flex; align-items: flex-start; gap: var(--space-md);">
+              <i data-lucide="phone" style="color: var(--color-accent); flex-shrink: 0; margin-top: 4px;"></i>
+              <div>
+                <strong>Telefonnummern:</strong><br>
+                Festnetz: <a href="tel:03593231452" style="font-weight: 700; color: var(--color-primary);">035932 / 31452</a><br>
+                Mobil: <a href="tel:015209175706" style="color: var(--color-primary);">0152 / 09175706</a>
+              </div>
+            </div>
+            
+            <div style="display: flex; align-items: flex-start; gap: var(--space-md); border-top: 1px solid var(--color-border); padding-top: var(--space-md);">
+              <i data-lucide="mail" style="color: var(--color-accent); flex-shrink: 0; margin-top: 4px;"></i>
+              <div>
+                <strong>E-Mail-Adresse:</strong><br>
+                <a href="mailto:motorgeraete.tille@t-online.de" style="color: var(--color-primary);">motorgeraete.tille@t-online.de</a>
+              </div>
+            </div>
+
+            <div style="display: flex; align-items: flex-start; gap: var(--space-md); border-top: 1px solid var(--color-border); padding-top: var(--space-md);">
+              <i data-lucide="clock" style="color: var(--color-accent); flex-shrink: 0; margin-top: 4px;"></i>
+              <div>
+                <strong>Öffnungszeiten:</strong><br>
+                Montag – Freitag: 08:00 – 18:00 Uhr<br>
+                Samstag: 09:00 – 12:00 Uhr
+              </div>
+            </div>
+
+            <div style="display: flex; align-items: flex-start; gap: var(--space-md); border-top: 1px solid var(--color-border); padding-top: var(--space-md);">
+              <i data-lucide="credit-card" style="color: var(--color-accent); flex-shrink: 0; margin-top: 4px;"></i>
+              <div>
+                <strong>Zahlungsarten vor Ort:</strong><br>
+                Barzahlung
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form Panel -->
+      <div>
+        <div class="card">
+          <h3 style="margin-bottom: var(--space-md);">Online-Anfrage</h3>
+          <form class="contact-form">
+            <div class="form-group">
+              <label class="form-label" for="cnt-name">Name</label>
+              <input type="text" id="cnt-name" name="name" class="form-control" placeholder="Ihr Name" required>
+            </div>
+            
+            <div class="form-group">
+              <label class="form-label" for="cnt-email">E-Mail-Adresse</label>
+              <input type="email" id="cnt-email" name="email" class="form-control" placeholder="ihre.mail@beispiel.de" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="cnt-tel">Telefonnummer (optional)</label>
+              <input type="tel" id="cnt-tel" name="tel" class="form-control" placeholder="z. B. 0170 1234567">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="cnt-anliegen">Ihr Anliegen</label>
+              <select id="cnt-anliegen" name="anliegen" class="form-control">
+                <option value="kauf">Kaufberatung / Neugerät</option>
+                <option value="service">Reparatur / Wartung / Werkstatt</option>
+                <option value="miete">Gerät mieten (Mietpark)</option>
+                <option value="sonstiges">Allgemeine Anfrage</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="cnt-message">Ihre Nachricht</label>
+              <textarea id="cnt-message" name="message" class="form-control" placeholder="Beschreiben Sie hier Ihr Anliegen..." required></textarea>
+            </div>
+
+            <div class="checkbox-group">
+              <input type="checkbox" id="cnt-privacy" name="privacy" class="checkbox-input" required>
+              <label class="checkbox-label" for="cnt-privacy">Ich willige ein, dass meine eingegebenen Daten zur Bearbeitung als E-Mail an uns geschickt und gespeichert werden. Weitere Infos in der Datenschutzerklärung.</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: var(--space-lg);"><i data-lucide="send"></i> Anfrage senden</button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Anfahrt / Route Planning Section -->
+  <section class="section section-alt" id="anfahrt" style="border-top: 1px solid var(--color-border);">
+    <div class="container grid-2" style="align-items: center;">
+      <div>
+        <!-- Map visual pattern instead of static map -->
+        <div style="background-color: var(--color-bg-white); height: 350px; border-radius: var(--radius-card); border: 1px solid var(--color-border); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: var(--space-xl); position: relative; overflow: hidden; box-shadow: var(--shadow-sm);">
+          <div style="position: absolute; inset: 0; opacity: 0.08; background-image: radial-gradient(var(--color-primary) 1.5px, transparent 1.5px); background-size: 24px 24px;"></div>
+          <i data-lucide="map" style="width: 48px; height: 48px; color: var(--color-accent); margin-bottom: var(--space-md); z-index: 1;"></i>
+          <h3 style="z-index: 1; margin-bottom: var(--space-xs);">Lage & Anreise</h3>
+          <p style="z-index: 1; max-width: 320px; font-size: 0.9rem; color: var(--color-body-light);">Am Bahnhof 3, 02694 Guttau<br>Gewerbegebiet direkt an den Gleisen</p>
+        </div>
+      </div>
+
+      <div>
+        <span class="section-subtitle">Wegbeschreibung</span>
+        <h2>Finden Sie den Weg zu uns</h2>
+        <p class="lead" style="margin-bottom: var(--space-xl);">Unser Betrieb befindet sich in Guttau direkt am Bahnhof. Planen Sie Ihre Route ganz unkompliziert mit Google Maps.</p>
+        
+        <div class="card">
+          <form action="https://www.google.de/maps/dir//Am Bahnhof 3,02694+Guttau /@51.248924,14.545127,12z" target="_blank" method="GET">
+            <div class="form-group">
+              <label class="form-label">Unsere Adresse:</label>
+              <div style="background-color: var(--color-bg-base); padding: var(--space-md); border-radius: var(--radius-input); font-weight: 500; font-size: 0.95rem; border: 1px solid var(--color-border);">
+                Tille Motorgeräte<br>
+                Am Bahnhof 3<br>
+                02694 Guttau
+              </div>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="width: 100%;"><i data-lucide="navigation"></i> Route mit Google Maps planen</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div style="font-family: var(--font-family-headings); font-weight: 800; font-size: 1.5rem; color: #FFFFFF; margin-bottom: var(--space-md);">Tille Motorgeräte</div>
+        <p class="footer-text">Ihr Fachhandelspartner für hochwertige Garten-, Forst- und Kommunaltechnik in der Oberlausitz. Eigene Meisterwerkstatt, umfassende Beratung und verlässlicher Ersatzteilservice.</p>
+        <p class="footer-text">Inhaber: Mario Tille</p>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Menü</h4>
+        <ul class="footer-links-list">
+          <li class="footer-link-item"><a href="/" class="footer-link">Startseite</a></li>
+          <li class="footer-link-item"><a href="/produkte.html" class="footer-link">Produkte</a></li>
+          <li class="footer-link-item"><a href="/service.html" class="footer-link">Service & Werkstatt</a></li>
+          <li class="footer-link-item"><a href="/mietgeraete.html" class="footer-link">Mietgeräte</a></li>
+          <li class="footer-link-item"><a href="/ueber-uns.html" class="footer-link">Über uns</a></li>
+          <li class="footer-link-item"><a href="/kontakt.html" class="footer-link">Kontakt</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Top Kategorien</h4>
+        <ul class="footer-links-list">
+          <li class="footer-link-item"><a href="/produkte.html?cat=rasenmaeher" class="footer-link">Rasenmäher</a></li>
+          <li class="footer-link-item"><a href="/produkte.html?cat=motorsaegen" class="footer-link">Motorsägen</a></li>
+          <li class="footer-link-item"><a href="/produkte.html?cat=holzspalter" class="footer-link">Holzspalter</a></li>
+          <li class="footer-link-item"><a href="/produkte.html?cat=heckenscheren" class="footer-link">Heckenscheren</a></li>
+          <li class="footer-link-item"><a href="/produkte.html?cat=kehrmaschinen" class="footer-link">Kehrmaschinen</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Anschrift</h4>
+        <ul class="footer-contact-list">
+          <li class="footer-contact-item">
+            <i class="footer-contact-icon" data-lucide="map-pin" style="width: 18px; height: 18px;"></i>
+            <span>Am Bahnhof 3<br>02694 Guttau (bei Bautzen)</span>
+          </li>
+          <li class="footer-contact-item">
+            <i class="footer-contact-icon" data-lucide="phone" style="width: 18px; height: 18px;"></i>
+            <span>Tel.: 035932 / 31452<br>Mobil: 0152 / 09175706</span>
+          </li>
+          <li class="footer-contact-item">
+            <i class="footer-contact-icon" data-lucide="printer" style="width: 18px; height: 18px;"></i>
+            <span>Fax: 035932 / 32031</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>&copy; 2026 Tille Motorgeräte. Alle Rechte vorbehalten.</div>
+      <div class="footer-legal-links">
+        <a href="/ueber-uns.html#impressum" class="footer-legal-link">Impressum</a>
+        <a href="/ueber-uns.html#datenschutz" class="footer-legal-link">Datenschutz</a>
+        <a href="/ueber-uns.html#agb" class="footer-legal-link">AGB</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile CTA Bar -->
+  <div class="sticky-mobile-cta">
+    <a href="tel:03593231452" class="mobile-cta-btn mobile-cta-btn-call">
+      <i data-lucide="phone" style="width: 18px; height: 18px;"></i> Anrufen
+    </a>
+    <a href="/kontakt.html" class="mobile-cta-btn mobile-cta-btn-inquiry">
+      <i data-lucide="mail" style="width: 18px; height: 18px;"></i> Anfrage senden
+    </a>
+  </div>
+
+  <script type="module" src="/main.js"></script>
+
+  <!-- URL Parameter Form Preselector Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const requestType = urlParams.get('anfrage') || urlParams.get('anliegen');
+      const selectElement = document.getElementById('cnt-anliegen');
+      const messageElement = document.getElementById('cnt-message');
+      
+      if (selectElement && requestType) {
+        let optionValue = 'sonstiges';
+        let initialMessage = '';
+
+        if (requestType.includes('stihl-fs-70')) {
+          optionValue = 'kauf';
+          initialMessage = 'Ich interessiere mich für die Stihl FS 70 RC-E Motorsense. Bitte senden Sie mir ein Angebot.';
+        } else if (requestType.includes('husqvarna-120i')) {
+          optionValue = 'kauf';
+          initialMessage = 'Ich interessiere mich für die Husqvarna 120i Akku-Kettensäge. Bitte senden Sie mir ein Angebot.';
+        } else if (requestType.includes('stihl-fs-55')) {
+          optionValue = 'kauf';
+          initialMessage = 'Ich interessiere mich für die Stihl FS 55 R Motorsense. Bitte teilen Sie mir den Preis mit.';
+        } else if (requestType.includes('posch-spaltaxt')) {
+          optionValue = 'kauf';
+          initialMessage = 'Ich interessiere mich für den Posch Spaltaxt 6 Holzspalter. Bitte senden Sie mir ein Angebot.';
+        } else if (requestType === 'service') {
+          optionValue = 'service';
+        } else if (requestType === 'miete') {
+          optionValue = 'miete';
+        }
+
+        // Set select value
+        selectElement.value = optionValue;
+        
+        // Set message value
+        if (messageElement && initialMessage) {
+          messageElement.value = initialMessage;
+        }
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produkte & Sortiment | Tille Motorgeräte Guttau</title>
+  <meta name="description" content="Entdecken Sie das Sortiment von Tille Motorgeräte. Rasenmäher, Motorsägen, Holzspalter & Zubehör führender Marken wie Stihl, Husqvarna, Posch & Solo.">
+  <link rel="stylesheet" href="/style.css">
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="/" class="logo-link">
+        <img class="logo-img" src="https://www.motorgeraete-tille.de/fotos/sites/308/2018/10/cropped-kopievonlogotille67.jpg" alt="Tille Motorgeräte Logo">
+      </a>
+      
+      <button class="mobile-menu-toggle" aria-label="Menü öffnen">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <nav class="nav-menu">
+        <a href="/" class="nav-link">Startseite</a>
+        <a href="/produkte.html" class="nav-link">Produkte</a>
+        <a href="/service.html" class="nav-link">Service & Werkstatt</a>
+        <a href="/mietgeraete.html" class="nav-link">Mietgeräte</a>
+        <a href="/ueber-uns.html" class="nav-link">Über uns</a>
+        <a href="/kontakt.html" class="nav-link">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Intro Header -->
+  <section class="page-intro-header">
+    <div class="container">
+      <h1>Unser Sortiment</h1>
+      <div class="page-intro-breadcrumbs">
+        <a href="/">Startseite</a> <span>/</span> Produkte
+      </div>
+    </div>
+  </section>
+
+  <!-- Sortiment & gartentechnik.com Integration Info -->
+  <section class="section">
+    <div class="container">
+      <div class="card" style="margin-bottom: var(--space-3xl); border-left: 5px solid var(--color-accent); background-color: var(--color-bg-base);">
+        <div style="display: flex; gap: var(--space-lg); align-items: flex-start;">
+          <div style="background-color: var(--color-accent); color: #FFFFFF; width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+            <i data-lucide="info" style="width: 24px; height: 24px;"></i>
+          </div>
+          <div>
+            <h3 style="margin-bottom: var(--space-xs); font-size: 1.25rem;">Hinweis zu unserem Online-Katalog</h3>
+            <p style="margin-bottom: 0; font-size: 0.95rem; color: var(--color-body-text);">Unser vollständiges Angebot mit detaillierten Spezifikationen und tagesaktuellen Preisen läuft über unser Portal auf <strong>gartentechnik.com</strong>. Auf dieser Seite sehen Sie ein ausgewähltes Portfolio. Jedes hier gelistete Gerät können Sie direkt bei uns in Guttau anfragen, testen und abholen.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filters Section -->
+      <div style="margin-bottom: var(--space-2xl); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--space-md);">
+        <div style="display: flex; gap: var(--space-xs); flex-wrap: wrap;">
+          <button class="btn btn-secondary filter-btn active" data-filter="all" style="padding: var(--space-xs) var(--space-md); font-size: 0.85rem;">Alle Marken</button>
+          <button class="btn btn-secondary filter-btn" data-filter="stihl" style="padding: var(--space-xs) var(--space-md); font-size: 0.85rem;">Stihl</button>
+          <button class="btn btn-secondary filter-btn" data-filter="husqvarna" style="padding: var(--space-xs) var(--space-md); font-size: 0.85rem;">Husqvarna</button>
+          <button class="btn btn-secondary filter-btn" data-filter="posch" style="padding: var(--space-xs) var(--space-md); font-size: 0.85rem;">Posch</button>
+        </div>
+        
+        <div style="font-size: 0.9rem; color: var(--color-body-light);">
+          Zeige <span id="product-count" style="font-weight: 700; color: var(--color-dark);">4</span> Produkte
+        </div>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="grid-4" id="products-grid">
+        
+        <!-- Product 1 -->
+        <div class="product-card" data-brand="stihl">
+          <div class="product-img-wrapper">
+            <img class="product-img" src="https://medien.gartentechnik.com/fotos/Stihl-FS_70_RC-E/normal-45/Stihl-FS_70_RC-E--26603_image-0.jpg?c=408c0c35187cecba372e1a67c34c17d0" alt="Stihl FS 70 RC-E">
+            <span class="product-badge">Top Angebot</span>
+          </div>
+          <div class="product-body">
+            <span class="product-brand">Stihl</span>
+            <h3 class="product-name">FS 70 RC-E Motorsense</h3>
+            <p class="product-desc">Robuste 0,9 kW-Motorsense mit Rundumgriff und umweltfreundlichem 2-MIX-Motor. Erleichterter Start durch Stihl ErgoStart.</p>
+          </div>
+          <div class="product-footer">
+            <div class="product-price">
+              509,- €
+              <span>inkl. USt. / auf Anfrage</span>
+            </div>
+            <a href="/kontakt.html?anfrage=stihl-fs-70" class="product-link">Anfragen <i data-lucide="chevron-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card" data-brand="husqvarna">
+          <div class="product-img-wrapper">
+            <img class="product-img" src="https://medien.gartentechnik.com/fotos/Husqvarna-120i_inkl._Akku_und_Ladeger_t_BLi20_und_QC80/normal-29/Husqvarna-120i_inkl._Akku_und_Ladeger_t_BLi20_und_QC80--26860_image-0.jpg?c=24c2369a696e80c52026ae6e4c4cbe74" alt="Husqvarna 120i">
+            <span class="product-badge">Akku-Power</span>
+          </div>
+          <div class="product-body">
+            <span class="product-brand">Husqvarna</span>
+            <h3 class="product-name">120i Akku-Kettensäge</h3>
+            <p class="product-desc">Leichte, handliche Akku-Säge inklusive Akku BLi20 und Ladegerät QC80. Werkzeuglose Kettenspannung, leiser Betrieb.</p>
+          </div>
+          <div class="product-footer">
+            <div class="product-price">
+              299,- €
+              <span>inkl. USt. / auf Anfrage</span>
+            </div>
+            <a href="/kontakt.html?anfrage=husqvarna-120i" class="product-link">Anfragen <i data-lucide="chevron-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card" data-brand="stihl">
+          <div class="product-img-wrapper">
+            <img class="product-img" src="https://medien.gartentechnik.com/fotos/Stihl-FS_55_R/normal-45/Stihl-FS_55_R--6185_image-0.jpg?c=ff900bcb9255b2abd8e071d4adf59175" alt="Stihl FS 55 R">
+          </div>
+          <div class="product-body">
+            <span class="product-brand">Stihl</span>
+            <h3 class="product-name">FS 55 R Motorsense</h3>
+            <p class="product-desc">Vielseitige Motorsense mit Rundumgriff für optimale Bewegungsfreiheit. Ideal zum Mähen kleinerer Rasenflächen.</p>
+          </div>
+          <div class="product-footer">
+            <div class="product-price">
+              Auf Anfrage
+              <span>inkl. USt.</span>
+            </div>
+            <a href="/kontakt.html?anfrage=stihl-fs-55" class="product-link">Anfragen <i data-lucide="chevron-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Product 4 (Mock representing other brands) -->
+        <div class="product-card" data-brand="posch">
+          <div class="product-img-wrapper">
+            <!-- Reuse original trimmer image as high quality catalog reference placeholder -->
+            <img class="product-img" src="https://medien.gartentechnik.com/fotos/Stihl-FS_70_RC-E/normal-45/Stihl-FS_70_RC-E--26603_image-0.jpg?c=408c0c35187cecba372e1a67c34c17d0" alt="Posch Spaltaxt 6" style="filter: hue-rotate(120deg);">
+            <span class="product-badge">Forsttechnik</span>
+          </div>
+          <div class="product-body">
+            <span class="product-brand">Posch</span>
+            <h3 class="product-name">Spaltaxt 6 Holzspalter</h3>
+            <p class="product-desc">Vertikaler Holzspalter mit 6 Tonnen Spaltkraft. Robuste Bauweise, einfacher Transport dank kompakter Abmessungen.</p>
+          </div>
+          <div class="product-footer">
+            <div class="product-price">
+              Auf Anfrage
+              <span>inkl. USt.</span>
+            </div>
+            <a href="/kontakt.html?anfrage=posch-spaltaxt" class="product-link">Anfragen <i data-lucide="chevron-right"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Large Catalog Call to Action -->
+  <section class="section section-alt" style="border-top: 1px solid var(--color-border);">
+    <div class="container" style="text-align: center; max-width: 780px;">
+      <i data-lucide="external-link" style="width: 48px; height: 48px; color: var(--color-accent); margin-bottom: var(--space-md);"></i>
+      <h2 style="margin-bottom: var(--space-md);">Sie suchen ein bestimmtes Modell?</h2>
+      <p class="lead" style="margin-bottom: var(--space-xl);">In unserem gartentechnik.com Portal finden Sie Hunderte weitere Geräte inklusive aller technischen Datenblätter. Wir bestellen jede gewünschte Ausführung für Sie und übergeben diese betriebsbereit.</p>
+      <a href="https://www.motorgeraete-tille.de/kaufen/" target="_blank" class="btn btn-primary">Gesamten gartentechnik.com Katalog öffnen <i data-lucide="arrow-up-right"></i></a>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div style="font-family: var(--font-family-headings); font-weight: 800; font-size: 1.5rem; color: #FFFFFF; margin-bottom: var(--space-md);">Tille Motorgeräte</div>
+        <p class="footer-text">Ihr Fachhandelspartner für hochwertige Garten-, Forst- und Kommunaltechnik in der Oberlausitz. Eigene Meisterwerkstatt, umfassende Beratung und verlässlicher Ersatzteilservice.</p>
+        <p class="footer-text">Inhaber: Mario Tille</p>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Menü</h4>
+        <ul class="footer-links-list">
+          <li class="footer-link-item"><a href="/" class="footer-link">Startseite</a></li>
+          <li class="footer-link-item"><a href="/produkte.html" class="footer-link">Produkte</a></li>
+          <li class="footer-link-item"><a href="/service.html" class="footer-link">Service & Werkstatt</a></li>
+          <li class="footer-link-item"><a href="/mietgeraete.html" class="footer-link">Mietgeräte</a></li>
+          <li class="footer-link-item"><a href="/ueber-uns.html" class="footer-link">Über uns</a></li>
+          <li class="footer-link-item"><a href="/kontakt.html" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Top Kategorien</h4>
+        <ul class="footer-links-list">
+          <li class="footer-link-item"><a href="/produkte.html?cat=rasenmaeher" class="footer-link">Rasenmäher</a></li>
+          <li class="footer-link-item"><a href="/produkte.html?cat=motorsaegen" class="footer-link">Motorsägen</a></li>
+          <li class="footer-link-item"><a href="/produkte.html?cat=holzspalter" class="footer-link">Holzspalter</a></li>
+          <li class="footer-link-item"><a href="/produkte.html?cat=heckenscheren" class="footer-link">Heckenscheren</a></li>
+          <li class="footer-link-item"><a href="/produkte.html?cat=kehrmaschinen" class="footer-link">Kehrmaschinen</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Anschrift</h4>
+        <ul class="footer-contact-list">
+          <li class="footer-contact-item">
+            <i class="footer-contact-icon" data-lucide="map-pin" style="width: 18px; height: 18px;"></i>
+            <span>Am Bahnhof 3<br>02694 Guttau (bei Bautzen)</span>
+          </li>
+          <li class="footer-contact-item">
+            <i class="footer-contact-icon" data-lucide="phone" style="width: 18px; height: 18px;"></i>
+            <span>Tel.: 035932 / 31452<br>Mobil: 0152 / 09175706</span>
+          </li>
+          <li class="footer-contact-item">
+            <i class="footer-contact-icon" data-lucide="printer" style="width: 18px; height: 18px;"></i>
+            <span>Fax: 035932 / 32031</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>&copy; 2026 Tille Motorgeräte. Alle Rechte vorbehalten.</div>
+      <div class="footer-legal-links">
+        <a href="/ueber-uns.html#impressum" class="footer-legal-link">Impressum</a>
+        <a href="/ueber-uns.html#datenschutz" class="footer-legal-link">Datenschutz</a>
+        <a href="/ueber-uns.html#agb" class="footer-legal-link">AGB</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile CTA Bar -->
+  <div class="sticky-mobile-cta">
+    <a href="tel:03593231452" class="mobile-cta-btn mobile-cta-btn-call">
+      <i data-lucide="phone" style="width: 18px; height: 18px;"></i> Anrufen
+    </a>
+    <a href="/kontakt.html" class="mobile-cta-btn mobile-cta-btn-inquiry">
+      <i data-lucide="mail" style="width: 18px; height: 18px;"></i> Anfrage senden
+    </a>
+  </div>
+
+  <script type="module" src="/main.js"></script>
+  
+  <!-- In-page Filter Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const productCards = document.querySelectorAll('.product-card');
+      const countSpan = document.getElementById('product-count');
+
+      filterButtons.forEach(button => {
+        button.addEventListener('click', () => {
+          // Remove active from all buttons
+          filterButtons.forEach(btn => btn.classList.remove('active'));
+          // Add active to clicked
+          button.classList.add('active');
+
+          const filter = button.getAttribute('data-filter');
+          let visibleCount = 0;
+
+          productCards.forEach(card => {
+            const brand = card.getAttribute('data-brand');
+            if (filter === 'all' || brand === filter) {
+              card.style.display = 'flex';
+              visibleCount++;
+            } else {
+              card.style.display = 'none';
+            }
+          });
+
+          countSpan.textContent = visibleCount;
+        });
+      });
+    });
+  </script>
+</body>
+</html>
